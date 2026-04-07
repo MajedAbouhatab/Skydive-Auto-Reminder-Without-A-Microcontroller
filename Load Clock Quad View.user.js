@@ -4,6 +4,9 @@
 // @version      1.8
 // @description  Show CLW, HOU, DAL, and SSM on one screen
 // @author       Majed Abouhatab
+// @homepageURL  https://www.hackster.io/abouhatab/skydive-auto-reminder-without-a-microcontroller-ac3ec9
+// @updateURL    https://github.com/MajedAbouhatab/Skydive-Auto-Reminder-Without-A-Microcontroller/raw/refs/heads/main/Load%20Clock%20Quad%20View.user.js
+// @downloadURL  https://github.com/MajedAbouhatab/Skydive-Auto-Reminder-Without-A-Microcontroller/raw/refs/heads/main/Load%20Clock%20Quad%20View.user.js
 // @match        https://*.skydivespaceland.com/*
 // @grant        none
 // ==/UserScript==
